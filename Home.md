@@ -1,1 +1,1 @@
-Welcome to the plotgui wiki!
+Hoş geldiniz.
